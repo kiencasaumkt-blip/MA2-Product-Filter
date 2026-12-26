@@ -1,0 +1,1084 @@
+{
+  "run": "DEMO-ONLY",
+  "demo": true,
+  "channel": "DEMO",
+  "slots": [
+    "9h",
+    "12h",
+    "18h",
+    "21h"
+  ],
+  "as_of": "2026-12-27T04:00:00+07:00",
+  "capabilities": {
+    "mode": "UNAVAILABLE",
+    "tested_at": "2026-12-27T04:00:00+07:00",
+    "reason": "Mô phỏng không có trường GMV",
+    "samples": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e"
+    ],
+    "no_direct_access": true
+  },
+  "products": [
+    {
+      "id": "P01",
+      "shop": "SHOP",
+      "sku": "100g",
+      "family": "demo1",
+      "name": "MẪU 1",
+      "url": "https://example.org/p1",
+      "angle": "Vết màu trên bàn",
+      "hook": "Lau tới đâu, vệt màu dừng ở đâu?",
+      "motion": "Vệt lau đi theo mép khăn.",
+      "claim": "Khăn lau bề mặt bàn",
+      "audience": "Người dọn bếp",
+      "objection": "Có để lại xơ?",
+      "risk": "Không cam kết sạch mọi vết",
+      "asset_ref": "https://example.org/demo",
+      "price": 125000,
+      "min_price": 100000,
+      "standard_pct": 8,
+      "standard_vnd": 10000,
+      "ads_pct": 6,
+      "shop_rating": 4.9,
+      "rating": 4.8,
+      "gmv": "UNKNOWN",
+      "age_days": 10,
+      "orders7": 3600,
+      "prev7": 1200,
+      "creators7": 30,
+      "prev_creators7": 25,
+      "trend7": 60,
+      "prev_trend7": 25,
+      "comments": 40,
+      "intent": 10,
+      "videos": 3,
+      "history": {
+        "checked": true,
+        "pending_upload": false,
+        "posted": [],
+        "angles": []
+      },
+      "animation": {
+        "problem": true,
+        "contact": true,
+        "mechanism": true,
+        "hooks3": true,
+        "packshot": true,
+        "distinct": true
+      },
+      "policy_ok": true,
+      "sku_match": true,
+      "authentic": true,
+      "in_stock": true,
+      "attachable": true,
+      "motion_safe": true,
+      "new_content": true,
+      "denylist_clear": true,
+      "brand": true,
+      "tvc": true,
+      "tiktok_ad": true,
+      "meta": true,
+      "affiliate": true,
+      "creator_wave": true,
+      "sales_surge": true,
+      "complete_creators": true,
+      "evidence": {
+        "listing": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/listing",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "live": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/live",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "history": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/history",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "policy": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/policy",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "creative": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/creative",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "launch": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/launch",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "sales": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/sales",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "creators": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/creators",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "trends": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/trends",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "comments": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/comments",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "brand": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/brand",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "tvc": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/tvc",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "tiktok_ad": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/tiktok_ad",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "meta": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/meta",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "affiliate": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/affiliate",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "creator_wave": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/creator_wave",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "sales_surge": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/sales_surge",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        }
+      }
+    },
+    {
+      "id": "P02",
+      "shop": "SHOP",
+      "sku": "100g",
+      "family": "demo2",
+      "name": "MẪU 2",
+      "url": "https://example.org/p2",
+      "angle": "Vết màu trên bàn",
+      "hook": "Lau tới đâu, vệt màu dừng ở đâu?",
+      "motion": "Vệt lau đi theo mép khăn.",
+      "claim": "Khăn lau bề mặt bàn",
+      "audience": "Người dọn bếp",
+      "objection": "Có để lại xơ?",
+      "risk": "Không cam kết sạch mọi vết",
+      "asset_ref": "https://example.org/demo",
+      "price": 125000,
+      "min_price": 100000,
+      "standard_pct": 8,
+      "standard_vnd": 10000,
+      "ads_pct": 6,
+      "shop_rating": 4.9,
+      "rating": 4.8,
+      "gmv": "UNKNOWN",
+      "age_days": 10,
+      "orders7": 3600,
+      "prev7": 1200,
+      "creators7": 30,
+      "prev_creators7": 25,
+      "trend7": 60,
+      "prev_trend7": 25,
+      "comments": 40,
+      "intent": 10,
+      "videos": 3,
+      "history": {
+        "checked": true,
+        "pending_upload": false,
+        "posted": [],
+        "angles": []
+      },
+      "animation": {
+        "problem": true,
+        "contact": true,
+        "mechanism": true,
+        "hooks3": true,
+        "packshot": true,
+        "distinct": true
+      },
+      "policy_ok": true,
+      "sku_match": true,
+      "authentic": true,
+      "in_stock": true,
+      "attachable": true,
+      "motion_safe": true,
+      "new_content": true,
+      "denylist_clear": true,
+      "brand": true,
+      "tvc": true,
+      "tiktok_ad": true,
+      "meta": true,
+      "affiliate": true,
+      "creator_wave": true,
+      "sales_surge": true,
+      "complete_creators": true,
+      "evidence": {
+        "listing": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/listing",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "live": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/live",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "history": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/history",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "policy": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/policy",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "creative": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/creative",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "launch": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/launch",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "sales": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/sales",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "creators": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/creators",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "trends": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/trends",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "comments": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/comments",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "brand": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/brand",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "tvc": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/tvc",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "tiktok_ad": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/tiktok_ad",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "meta": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/meta",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "affiliate": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/affiliate",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "creator_wave": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/creator_wave",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "sales_surge": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/sales_surge",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        }
+      }
+    },
+    {
+      "id": "P03",
+      "shop": "SHOP",
+      "sku": "100g",
+      "family": "demo3",
+      "name": "MẪU 3",
+      "url": "https://example.org/p3",
+      "angle": "Vết màu trên bàn",
+      "hook": "Lau tới đâu, vệt màu dừng ở đâu?",
+      "motion": "Vệt lau đi theo mép khăn.",
+      "claim": "Khăn lau bề mặt bàn",
+      "audience": "Người dọn bếp",
+      "objection": "Có để lại xơ?",
+      "risk": "Không cam kết sạch mọi vết",
+      "asset_ref": "https://example.org/demo",
+      "price": 125000,
+      "min_price": 100000,
+      "standard_pct": 8,
+      "standard_vnd": 10000,
+      "ads_pct": 6,
+      "shop_rating": 4.9,
+      "rating": 4.8,
+      "gmv": "UNKNOWN",
+      "age_days": 10,
+      "orders7": 3600,
+      "prev7": 1200,
+      "creators7": 30,
+      "prev_creators7": 25,
+      "trend7": 60,
+      "prev_trend7": 25,
+      "comments": 40,
+      "intent": 10,
+      "videos": 3,
+      "history": {
+        "checked": true,
+        "pending_upload": false,
+        "posted": [],
+        "angles": []
+      },
+      "animation": {
+        "problem": true,
+        "contact": true,
+        "mechanism": true,
+        "hooks3": true,
+        "packshot": true,
+        "distinct": true
+      },
+      "policy_ok": true,
+      "sku_match": true,
+      "authentic": true,
+      "in_stock": true,
+      "attachable": true,
+      "motion_safe": true,
+      "new_content": true,
+      "denylist_clear": true,
+      "brand": true,
+      "tvc": true,
+      "tiktok_ad": true,
+      "meta": true,
+      "affiliate": true,
+      "creator_wave": true,
+      "sales_surge": true,
+      "complete_creators": true,
+      "evidence": {
+        "listing": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/listing",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "live": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/live",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "history": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/history",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "policy": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/policy",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "creative": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/creative",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "launch": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/launch",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "sales": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/sales",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "creators": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/creators",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "trends": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/trends",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "comments": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/comments",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "brand": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/brand",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "tvc": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/tvc",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "tiktok_ad": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/tiktok_ad",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "meta": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/meta",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "affiliate": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/affiliate",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "creator_wave": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/creator_wave",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "sales_surge": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/sales_surge",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        }
+      }
+    },
+    {
+      "id": "P04",
+      "shop": "SHOP",
+      "sku": "100g",
+      "family": "demo4",
+      "name": "MẪU 4",
+      "url": "https://example.org/p4",
+      "angle": "Vết màu trên bàn",
+      "hook": "Lau tới đâu, vệt màu dừng ở đâu?",
+      "motion": "Vệt lau đi theo mép khăn.",
+      "claim": "Khăn lau bề mặt bàn",
+      "audience": "Người dọn bếp",
+      "objection": "Có để lại xơ?",
+      "risk": "Không cam kết sạch mọi vết",
+      "asset_ref": "https://example.org/demo",
+      "price": 125000,
+      "min_price": 100000,
+      "standard_pct": 8,
+      "standard_vnd": 10000,
+      "ads_pct": 6,
+      "shop_rating": 4.9,
+      "rating": 4.8,
+      "gmv": "UNKNOWN",
+      "age_days": 10,
+      "orders7": 3600,
+      "prev7": 1200,
+      "creators7": 30,
+      "prev_creators7": 25,
+      "trend7": 60,
+      "prev_trend7": 25,
+      "comments": 40,
+      "intent": 10,
+      "videos": 3,
+      "history": {
+        "checked": true,
+        "pending_upload": false,
+        "posted": [],
+        "angles": []
+      },
+      "animation": {
+        "problem": true,
+        "contact": true,
+        "mechanism": true,
+        "hooks3": true,
+        "packshot": true,
+        "distinct": true
+      },
+      "policy_ok": true,
+      "sku_match": true,
+      "authentic": true,
+      "in_stock": true,
+      "attachable": true,
+      "motion_safe": true,
+      "new_content": true,
+      "denylist_clear": true,
+      "brand": true,
+      "tvc": true,
+      "tiktok_ad": true,
+      "meta": true,
+      "affiliate": true,
+      "creator_wave": true,
+      "sales_surge": true,
+      "complete_creators": true,
+      "evidence": {
+        "listing": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/listing",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "live": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/live",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "history": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/history",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "policy": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/policy",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "creative": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/creative",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "launch": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/launch",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "sales": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/sales",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "creators": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/creators",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "trends": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/trends",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "comments": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/comments",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "brand": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/brand",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "tvc": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/tvc",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "tiktok_ad": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/tiktok_ad",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "meta": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/meta",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "affiliate": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/affiliate",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "creator_wave": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/creator_wave",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "sales_surge": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/sales_surge",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        }
+      }
+    },
+    {
+      "id": "P05",
+      "shop": "SHOP",
+      "sku": "100g",
+      "family": "demo5",
+      "name": "MẪU 5",
+      "url": "https://example.org/p5",
+      "angle": "Vết màu trên bàn",
+      "hook": "Lau tới đâu, vệt màu dừng ở đâu?",
+      "motion": "Vệt lau đi theo mép khăn.",
+      "claim": "Khăn lau bề mặt bàn",
+      "audience": "Người dọn bếp",
+      "objection": "Có để lại xơ?",
+      "risk": "Không cam kết sạch mọi vết",
+      "asset_ref": "https://example.org/demo",
+      "price": 125000,
+      "min_price": 100000,
+      "standard_pct": 8,
+      "standard_vnd": 10000,
+      "ads_pct": 6,
+      "shop_rating": 4.9,
+      "rating": 4.8,
+      "gmv": "UNKNOWN",
+      "age_days": 10,
+      "orders7": 3600,
+      "prev7": 1200,
+      "creators7": 30,
+      "prev_creators7": 25,
+      "trend7": 60,
+      "prev_trend7": 25,
+      "comments": 40,
+      "intent": 10,
+      "videos": 3,
+      "history": {
+        "checked": true,
+        "pending_upload": false,
+        "posted": [],
+        "angles": []
+      },
+      "animation": {
+        "problem": true,
+        "contact": true,
+        "mechanism": true,
+        "hooks3": true,
+        "packshot": true,
+        "distinct": true
+      },
+      "policy_ok": true,
+      "sku_match": true,
+      "authentic": true,
+      "in_stock": true,
+      "attachable": true,
+      "motion_safe": true,
+      "new_content": true,
+      "denylist_clear": true,
+      "brand": true,
+      "tvc": true,
+      "tiktok_ad": true,
+      "meta": true,
+      "affiliate": true,
+      "creator_wave": true,
+      "sales_surge": true,
+      "complete_creators": true,
+      "evidence": {
+        "listing": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/listing",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "live": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/live",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "history": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/history",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "policy": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/policy",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "creative": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/creative",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "launch": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/launch",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "sales": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/sales",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "creators": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/creators",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "trends": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/trends",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "comments": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/comments",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "brand": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/brand",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "tvc": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/tvc",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "tiktok_ad": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/tiktok_ad",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "meta": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/meta",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "affiliate": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/affiliate",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "creator_wave": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/creator_wave",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "sales_surge": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/sales_surge",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        }
+      }
+    },
+    {
+      "id": "P06",
+      "shop": "SHOP",
+      "sku": "100g",
+      "family": "demo6",
+      "name": "MẪU 6",
+      "url": "https://example.org/p6",
+      "angle": "Vết màu trên bàn",
+      "hook": "Lau tới đâu, vệt màu dừng ở đâu?",
+      "motion": "Vệt lau đi theo mép khăn.",
+      "claim": "Khăn lau bề mặt bàn",
+      "audience": "Người dọn bếp",
+      "objection": "Có để lại xơ?",
+      "risk": "Không cam kết sạch mọi vết",
+      "asset_ref": "https://example.org/demo",
+      "price": 125000,
+      "min_price": 100000,
+      "standard_pct": 8,
+      "standard_vnd": 10000,
+      "ads_pct": 6,
+      "shop_rating": 4.9,
+      "rating": 4.8,
+      "gmv": "UNKNOWN",
+      "age_days": 10,
+      "orders7": 3600,
+      "prev7": 1200,
+      "creators7": 30,
+      "prev_creators7": 25,
+      "trend7": 60,
+      "prev_trend7": 25,
+      "comments": 40,
+      "intent": 10,
+      "videos": 3,
+      "history": {
+        "checked": true,
+        "pending_upload": false,
+        "posted": [],
+        "angles": []
+      },
+      "animation": {
+        "problem": true,
+        "contact": true,
+        "mechanism": true,
+        "hooks3": true,
+        "packshot": true,
+        "distinct": true
+      },
+      "policy_ok": true,
+      "sku_match": true,
+      "authentic": true,
+      "in_stock": true,
+      "attachable": true,
+      "motion_safe": true,
+      "new_content": true,
+      "denylist_clear": true,
+      "brand": true,
+      "tvc": true,
+      "tiktok_ad": true,
+      "meta": true,
+      "affiliate": true,
+      "creator_wave": true,
+      "sales_surge": true,
+      "complete_creators": true,
+      "evidence": {
+        "listing": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/listing",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "live": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/live",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "history": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/history",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "policy": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/policy",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "creative": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/creative",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "launch": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/launch",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "sales": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/sales",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "creators": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/creators",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "trends": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/trends",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "comments": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/comments",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "brand": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/brand",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "tvc": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/tvc",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "tiktok_ad": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/tiktok_ad",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "meta": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/meta",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "affiliate": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/affiliate",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "creator_wave": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/creator_wave",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "sales_surge": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/sales_surge",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        }
+      }
+    },
+    {
+      "id": "P07",
+      "shop": "SHOP",
+      "sku": "100g",
+      "family": "demo7",
+      "name": "MẪU 7",
+      "url": "https://example.org/p7",
+      "angle": "Vết màu trên bàn",
+      "hook": "Lau tới đâu, vệt màu dừng ở đâu?",
+      "motion": "Vệt lau đi theo mép khăn.",
+      "claim": "Khăn lau bề mặt bàn",
+      "audience": "Người dọn bếp",
+      "objection": "Có để lại xơ?",
+      "risk": "Không cam kết sạch mọi vết",
+      "asset_ref": "https://example.org/demo",
+      "price": 125000,
+      "min_price": 100000,
+      "standard_pct": 4,
+      "standard_vnd": 10000,
+      "ads_pct": 6,
+      "shop_rating": 4.9,
+      "rating": 4.8,
+      "gmv": "UNKNOWN",
+      "age_days": 10,
+      "orders7": 3600,
+      "prev7": 1200,
+      "creators7": 30,
+      "prev_creators7": 25,
+      "trend7": 60,
+      "prev_trend7": 25,
+      "comments": 40,
+      "intent": 10,
+      "videos": 3,
+      "history": {
+        "checked": true,
+        "pending_upload": false,
+        "posted": [],
+        "angles": []
+      },
+      "animation": {
+        "problem": true,
+        "contact": true,
+        "mechanism": true,
+        "hooks3": true,
+        "packshot": true,
+        "distinct": true
+      },
+      "policy_ok": true,
+      "sku_match": true,
+      "authentic": true,
+      "in_stock": true,
+      "attachable": true,
+      "motion_safe": true,
+      "new_content": true,
+      "denylist_clear": true,
+      "brand": true,
+      "tvc": true,
+      "tiktok_ad": true,
+      "meta": true,
+      "affiliate": true,
+      "creator_wave": true,
+      "sales_surge": true,
+      "complete_creators": true,
+      "evidence": {
+        "listing": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/listing",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "live": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/live",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "history": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/history",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "policy": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/policy",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "creative": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/creative",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "launch": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/launch",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "sales": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/sales",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "creators": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/creators",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "trends": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/trends",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "comments": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/comments",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "brand": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/brand",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "tvc": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/tvc",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "tiktok_ad": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/tiktok_ad",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "meta": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/meta",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "affiliate": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/affiliate",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "creator_wave": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/creator_wave",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        },
+        "sales_surge": {
+          "at": "2026-12-27T04:00:00+07:00",
+          "ref": "https://example.org/sales_surge",
+          "note": "DỮ LIỆU GIẢ LẬP"
+        }
+      }
+    }
+  ]
+}

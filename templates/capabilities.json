@@ -1,0 +1,23 @@
+{
+  "mode": "UNTESTED",
+  "tested_at": null,
+  "reason": "",
+  "samples": [],
+  "fields": {
+    "affiliate": "UNTESTED",
+    "product_id": "UNTESTED",
+    "shop": "UNTESTED",
+    "sku": "UNTESTED",
+    "price": "UNTESTED",
+    "rating": "UNTESTED",
+    "rate_standard": "UNTESTED",
+    "rate_ads": "UNTESTED",
+    "orders7": "UNTESTED",
+    "creators7": "UNTESTED",
+    "active_ads": "UNTESTED",
+    "export": "UNTESTED",
+    "remote": "UNTESTED",
+    "drive": "UNTESTED"
+  },
+  "no_direct_access": null
+}

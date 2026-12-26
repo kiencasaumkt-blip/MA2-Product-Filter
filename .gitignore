@@ -1,0 +1,6 @@
+private/
+work/
+*.part
+__pycache__/
+.env*
+*.sqlite*

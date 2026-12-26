@@ -1,0 +1,40 @@
+{
+  "version": "1.1",
+  "budget": [
+    8,
+    12,
+    40,
+    15,
+    70,
+    45,
+    40,
+    15,
+    10,
+    45
+  ],
+  "target": 4,
+  "reserves": 2,
+  "ads_min": 75,
+  "standard_pct": 5,
+  "standard_vnd": 5000,
+  "rating": 4.5,
+  "shop_rating": 4.7,
+  "ttl_minutes": 180,
+  "epm_scenarios": [
+    [
+      0.008,
+      0.015,
+      0.2
+    ],
+    [
+      0.018,
+      0.03,
+      0.12
+    ],
+    [
+      0.03,
+      0.05,
+      0.08
+    ]
+  ]
+}

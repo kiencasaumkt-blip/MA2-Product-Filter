@@ -1,0 +1,213 @@
+{
+  "run": "",
+  "channel": "",
+  "slots": [],
+  "capabilities": {
+    "mode": "UNTESTED",
+    "tested_at": null,
+    "reason": "",
+    "samples": [],
+    "fields": {
+      "affiliate": "UNTESTED",
+      "product_id": "UNTESTED",
+      "shop": "UNTESTED",
+      "sku": "UNTESTED",
+      "price": "UNTESTED",
+      "rating": "UNTESTED",
+      "rate_standard": "UNTESTED",
+      "rate_ads": "UNTESTED",
+      "orders7": "UNTESTED",
+      "creators7": "UNTESTED",
+      "active_ads": "UNTESTED",
+      "export": "UNTESTED",
+      "remote": "UNTESTED",
+      "drive": "UNTESTED"
+    },
+    "no_direct_access": null
+  },
+  "products": [
+    {
+      "id": null,
+      "shop": null,
+      "sku": null,
+      "family": null,
+      "name": null,
+      "url": null,
+      "angle": null,
+      "hook": null,
+      "motion": null,
+      "claim": null,
+      "audience": null,
+      "objection": null,
+      "risk": null,
+      "asset_ref": null,
+      "price": null,
+      "min_price": null,
+      "standard_pct": null,
+      "standard_vnd": null,
+      "ads_pct": null,
+      "shop_rating": null,
+      "rating": null,
+      "gmv": "UNKNOWN",
+      "age_days": null,
+      "orders7": null,
+      "prev7": null,
+      "creators7": null,
+      "prev_creators7": null,
+      "trend7": null,
+      "prev_trend7": null,
+      "comments": null,
+      "intent": null,
+      "videos": null,
+      "history": {
+        "checked": null,
+        "pending_upload": null,
+        "posted": [],
+        "angles": [],
+        "orders": null,
+        "views": null,
+        "clicks": null,
+        "zero_review_at": null,
+        "strong_settled": null,
+        "cohort_views": null,
+        "cohort_orders": null,
+        "settled_vnd": null,
+        "pending_vnd": null,
+        "fully_settled": null,
+        "ads_fraction": null
+      },
+      "animation": {
+        "problem": null,
+        "contact": null,
+        "mechanism": null,
+        "hooks3": null,
+        "packshot": null,
+        "distinct": null
+      },
+      "policy_ok": null,
+      "sku_match": null,
+      "authentic": null,
+      "in_stock": null,
+      "attachable": null,
+      "motion_safe": null,
+      "new_content": null,
+      "denylist_clear": null,
+      "brand": null,
+      "tvc": null,
+      "tiktok_ad": null,
+      "meta": null,
+      "affiliate": null,
+      "creator_wave": null,
+      "sales_surge": null,
+      "complete_creators": null,
+      "evidence": {
+        "listing": {
+          "at": null,
+          "ref": null,
+          "note": null
+        },
+        "live": {
+          "at": null,
+          "ref": null,
+          "note": null
+        },
+        "history": {
+          "at": null,
+          "ref": null,
+          "note": null
+        },
+        "policy": {
+          "at": null,
+          "ref": null,
+          "note": null
+        },
+        "creative": {
+          "at": null,
+          "ref": null,
+          "note": null
+        },
+        "launch": {
+          "at": null,
+          "ref": null,
+          "note": null
+        },
+        "sales": {
+          "at": null,
+          "ref": null,
+          "note": null
+        },
+        "creators": {
+          "at": null,
+          "ref": null,
+          "note": null
+        },
+        "trends": {
+          "at": null,
+          "ref": null,
+          "note": null
+        },
+        "comments": {
+          "at": null,
+          "ref": null,
+          "note": null
+        },
+        "brand": {
+          "at": null,
+          "ref": null,
+          "note": null
+        },
+        "tvc": {
+          "at": null,
+          "ref": null,
+          "note": null
+        },
+        "tiktok_ad": {
+          "at": null,
+          "ref": null,
+          "note": null
+        },
+        "meta": {
+          "at": null,
+          "ref": null,
+          "note": null
+        },
+        "affiliate": {
+          "at": null,
+          "ref": null,
+          "note": null
+        },
+        "creator_wave": {
+          "at": null,
+          "ref": null,
+          "note": null
+        },
+        "sales_surge": {
+          "at": null,
+          "ref": null,
+          "note": null
+        },
+        "gmv": {
+          "at": null,
+          "ref": null,
+          "note": null
+        },
+        "sku_recheck": {
+          "at": null,
+          "ref": null,
+          "note": null
+        },
+        "cohort": {
+          "at": null,
+          "ref": null,
+          "note": null
+        },
+        "peers": {
+          "at": null,
+          "ref": null,
+          "note": null
+        }
+      },
+      "peer_rates": []
+    }
+  ]
+}
